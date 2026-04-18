@@ -1,0 +1,741 @@
+/* ===================== */
+/* CARDS GRID */
+/* ===================== */
+
+.cards-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 16px;
+  margin: 14px 0 18px;
+}
+
+/* ===================== */
+/* HARVESTING CARDS */
+/* ===================== */
+
+.harvest-card {
+  border-radius: 14px;
+  padding: 20px 20px 18px;
+  min-height: 260px;
+}
+
+body.dark .pre-card {
+  background: #0f172a;
+  border: 1px solid #1e293b;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.4);
+}
+
+body.light .pre-card {
+  background: #ffffff;
+  border: 1px solid #dfe7f2;
+  box-shadow: 0 10px 24px rgba(15, 23, 42, 0.08);
+}
+
+body.dark .after-card {
+  background: linear-gradient(135deg, #2b6ff2 0%, #3182f6 50%, #2563eb 100%);
+  color: #ffffff;
+  border: 1px solid rgba(255, 255, 255, 0.08);
+  box-shadow: 0 12px 35px rgba(37, 99, 235, 0.35);
+}
+
+body.light .after-card {
+  background: linear-gradient(135deg, #2b6ff2 0%, #3182f6 100%);
+  color: #ffffff;
+  border: 1px solid #2b6ff2;
+  box-shadow: 0 10px 24px rgba(37, 99, 235, 0.25);
+}
+
+.harvest-card h2 {
+  font-size: 18px;
+  font-weight: 700;
+  margin-bottom: 16px;
+}
+
+/* card column layout */
+.card-columns {
+  display: grid;
+  grid-template-columns: 1fr 0.9fr 0.9fr;
+  gap: 8px 14px;
+  align-items: center;
+}
+
+.card-head {
+  text-align: center;
+  font-size: 13px;
+  color: #94a3b8;
+}
+
+body.light .pre-card .card-head {
+  color: #667085;
+}
+
+body.dark .pre-card .card-head {
+  color: #94a3b8;
+}
+
+body.light .after-card .card-head {
+  color: rgba(255, 255, 255, 0.85);
+}
+
+.metric-row {
+  display: contents;
+}
+
+.metric-label {
+  font-size: 14px;
+  font-weight: 500;
+  color: inherit;
+}
+
+.metric-value {
+  text-align: center;
+  font-size: 14px;
+  font-weight: 700;
+}
+
+.metric-row-strong .metric-label,
+.metric-row-strong .metric-value {
+  font-weight: 800;
+}
+
+.realised-line {
+  margin-top: 16px;
+  display: flex;
+  align-items: baseline;
+  justify-content: space-between;
+  gap: 16px;
+  font-size: 15px;
+}
+
+.realised-line strong {
+  font-size: 26px;
+  font-weight: 800;
+}
+
+.realised-line--after {
+  color: #ffffff;
+}
+
+.savings-line {
+  margin-top: 10px;
+  font-size: 12px;
+  color: #e0e7ff;
+}
+
+body.light .savings-line {
+  color: #dbeafe;
+}
+
+/* ===================== */
+/* DISCLAIMER */
+/* ===================== */
+
+.disclaimer-box {
+  border-radius: 12px;
+  overflow: hidden;
+  margin-bottom: 16px;
+}
+
+body.dark .disclaimer-box {
+  background: #0b1220;
+  border: 1px solid #1e293b;
+  box-shadow: 0 10px 24px rgba(0, 0, 0, 0.25);
+}
+
+body.light .disclaimer-box {
+  background: #f4f8ff;
+  border: 1px solid #7da8ff;
+  box-shadow: 0 8px 20px rgba(59, 130, 246, 0.08);
+}
+
+.disclaimer-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  padding: 12px 14px;
+  cursor: pointer;
+  font-size: 14px;
+  font-weight: 700;
+  background: transparent;
+  border: 0;
+  width: 100%;
+  text-align: left;
+}
+
+body.light .disclaimer-header {
+  color: #0f172a;
+}
+
+body.dark .disclaimer-header {
+  color: #e5eef8;
+}
+
+.disclaimer-list {
+  margin: 0;
+  padding: 0 18px 14px 34px;
+  line-height: 1.6;
+  font-size: 13px;
+}
+
+body.light .disclaimer-list {
+  color: #1f2937;
+}
+
+body.dark .disclaimer-list {
+  color: #cbd5f5;
+}
+
+/* ===================== */
+/* TABLE CARD */
+/* ===================== */
+
+.table-card {
+  border-radius: 14px;
+  padding: 12px 0 8px;
+  overflow: hidden;
+  margin-bottom: 16px;
+}
+
+body.dark .table-card {
+  background: #0f172a;
+  border: 1px solid #1e293b;
+  box-shadow: 0 10px 24px rgba(0, 0, 0, 0.25);
+}
+
+body.light .table-card {
+  background: #ffffff;
+  border: 1px solid #dfe7f2;
+  box-shadow: 0 10px 24px rgba(15, 23, 42, 0.08);
+}
+
+.table-card h2 {
+  padding: 2px 16px 12px;
+  margin: 0;
+  font-size: 18px;
+  font-weight: 700;
+}
+
+.table-scroll {
+  overflow-x: auto;
+}
+
+/* ===================== */
+/* HOLDINGS TABLE */
+/* ===================== */
+
+.holdings-table {
+  width: 100%;
+  border-collapse: separate;
+  border-spacing: 0;
+  min-width: 1080px;
+}
+
+.holdings-table thead th {
+  padding: 12px 14px;
+  font-size: 12px;
+  font-weight: 700;
+  text-align: left;
+  vertical-align: bottom;
+  border-right: 1px solid;
+}
+
+body.dark .holdings-table thead th {
+  background: #020617;
+  color: #94a3b8;
+  border-right-color: #1e293b;
+  border-bottom: 1px solid #1e293b;
+}
+
+body.light .holdings-table thead th {
+  background: #eef3fa;
+  color: #475569;
+  border-right-color: #dbe4f0;
+  border-bottom: 1px solid #dbe4f0;
+}
+
+.holdings-table thead th:last-child {
+  border-right: none;
+}
+
+.holdings-table tbody td {
+  padding: 12px 14px;
+  font-size: 13px;
+  vertical-align: middle;
+}
+
+body.dark .holdings-table tbody td {
+  border-top: 1px solid #1f2937;
+  color: #e5eef8;
+}
+
+body.light .holdings-table tbody td {
+  border-top: 1px solid #edf2f7;
+  color: #0f172a;
+}
+
+.holdings-table tbody tr {
+  transition: background 0.15s ease;
+}
+
+body.dark .holdings-table tbody tr:hover {
+  background: #17203a;
+}
+
+body.light .holdings-table tbody tr:hover {
+  background: #f6faff;
+}
+
+.row-selected {
+  background: rgba(59, 130, 246, 0.14) !important;
+}
+
+/* ===================== */
+/* ASSET CELL */
+/* ===================== */
+
+.asset-cell {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  min-width: 0;
+}
+
+.asset-cell img {
+  width: 24px;
+  height: 24px;
+  object-fit: cover;
+  flex: 0 0 auto;
+  border-radius: 50%;
+}
+
+.asset-name {
+  font-size: 13px;
+  font-weight: 700;
+  line-height: 1.1;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  max-width: 320px;
+}
+
+.asset-symbol,
+.sub-text {
+  font-size: 11px;
+  margin-top: 3px;
+}
+
+body.dark .asset-symbol,
+body.dark .sub-text {
+  color: #8091a8;
+}
+
+body.light .asset-symbol,
+body.light .sub-text {
+  color: #6b7280;
+}
+
+/* ===================== */
+/* VALUE CELLS */
+/* ===================== */
+
+.primary-cell {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+}
+
+.value-cell {
+  font-weight: 700;
+}
+
+.profit,
+.loss {
+  position: relative;
+  cursor: pointer;
+  font-weight: 700;
+}
+
+.profit {
+  color: #22c55e;
+}
+
+.loss {
+  color: #ef4444;
+}
+
+.profit:hover::after,
+.loss:hover::after {
+  content: attr(data-full);
+  position: absolute;
+  bottom: 130%;
+  left: 50%;
+  transform: translateX(-50%);
+  padding: 6px 10px;
+  border-radius: 6px;
+  font-size: 12px;
+  white-space: nowrap;
+  z-index: 10;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.18);
+}
+
+body.dark .profit:hover::after,
+body.dark .loss:hover::after {
+  background: #111827;
+  color: #e5eef8;
+  border: 1px solid #1e293b;
+}
+
+body.light .profit:hover::after,
+body.light .loss:hover::after {
+  background: #ffffff;
+  color: #0f172a;
+  border: 1px solid #cbd5e1;
+}
+
+.profit:hover::before,
+.loss:hover::before {
+  content: "";
+  position: absolute;
+  bottom: 115%;
+  left: 50%;
+  transform: translateX(-50%);
+  border-width: 6px;
+  border-style: solid;
+}
+
+body.dark .profit:hover::before,
+body.dark .loss:hover::before {
+  border-color: #111827 transparent transparent transparent;
+}
+
+body.light .profit:hover::before,
+body.light .loss:hover::before {
+  border-color: #ffffff transparent transparent transparent;
+}
+
+/* ===================== */
+/* VIEW ALL */
+/* ===================== */
+
+.view-all {
+  padding: 10px 16px 2px;
+  color: #3b82f6;
+  font-size: 13px;
+  font-weight: 600;
+  cursor: pointer;
+  user-select: none;
+}
+
+/* ===================== */
+/* RESPONSIVE */
+/* ===================== */
+
+@media (max-width: 980px) {
+  .cards-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .harvest-card {
+    min-height: auto;
+  }
+
+  .card-columns {
+    grid-template-columns: 1fr 0.85fr 0.85fr;
+  }
+
+  .realised-line strong {
+    font-size: 22px;
+  }
+
+  .holdings-table {
+    min-width: 960px;
+  }
+}
+
+/* .brand {
+  display: inline-flex;
+  align-items: center;
+  gap: 4px;
+  line-height: 1;
+}
+
+.brand-r {
+  font-size: 14px;
+  font-weight: 700;
+  color: #111827;
+  position: relative;
+  top: -0.2em;
+}
+ */
+/* ===================== */
+/* LOGO FIX */
+/* ===================== */
+
+.brand {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+}
+
+/* Move logo slightly right */
+.brand-shift {
+  margin-left: 8px;
+}
+
+/* Bigger logo */
+.brand-logo {
+  height: 30px;   /* increased from 22px */
+  width: auto;
+  display: block;
+
+  /* IMPORTANT: removes background issues */
+  background: transparent;
+  mix-blend-mode: multiply;
+}
+
+/* Fix ® alignment */
+.brand-r {
+  font-size: 14px;
+  font-weight: 700;
+  position: relative;
+  top: -6px;
+}
+
+/* Dark mode logo fix */
+body.dark .brand-logo {
+  mix-blend-mode: screen; /* removes white box effect */
+}
+
+
+.how-wrapper {
+  position: relative;
+  display: inline-block;
+}
+
+.how-tooltip {
+  position: absolute;
+  top: 28px;
+  left: 0;
+  width: 320px;
+  background: #111827;
+  color: #ffffff;
+  padding: 12px 14px;
+  border-radius: 8px;
+  box-shadow: 0 8px 24px rgba(0, 0, 0, 0.25);
+  font-size: 12px;
+  line-height: 1.5;
+  opacity: 0;
+  transform: translateY(-4px);
+  pointer-events: none;
+  transition: 0.2s ease;
+  z-index: 30;
+}
+
+.how-wrapper:hover .how-tooltip {
+  opacity: 1;
+  transform: translateY(0);
+  pointer-events: auto;
+}
+
+.how-tooltip::before {
+  content: "";
+  position: absolute;
+  top: -6px;
+  left: 70px;
+  border-width: 6px;
+  border-style: solid;
+  border-color: transparent transparent #111827 transparent;
+}
+
+.know-more {
+  color: #60a5fa;
+  font-weight: 600;
+  margin-left: 4px;
+}
+
+
+/* ===================== */
+/* MOBILE RESPONSIVE FIX */
+/* ===================== */
+
+@media (max-width: 768px) {
+  .page {
+    padding: 12px 12px 18px;
+  }
+
+  .topbar {
+    padding: 10px 0 12px;
+  }
+
+  body.light .topbar {
+    margin: 0 -12px 14px;
+    padding: 10px 12px;
+  }
+
+  .brand-logo {
+    height: 24px;
+  }
+
+  .brand-r {
+    font-size: 11px;
+    top: -4px;
+  }
+
+  .theme-btn {
+    height: 38px;
+    padding: 0 12px;
+    font-size: 13px;
+    border-radius: 8px;
+  }
+
+  .title-row {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 4px;
+    margin: 4px 0 12px;
+  }
+
+  .title-row h1 {
+    font-size: 22px;
+    line-height: 1.15;
+  }
+
+  .how-it-works {
+    font-size: 12px;
+  }
+
+  .disclaimer-box {
+    border-radius: 10px;
+    margin-bottom: 14px;
+  }
+
+  .disclaimer-header {
+    padding: 10px 12px;
+    font-size: 13px;
+  }
+
+  .disclaimer-list {
+    padding: 0 12px 12px 28px;
+    font-size: 12px;
+    line-height: 1.45;
+  }
+
+  .cards-grid {
+    grid-template-columns: 1fr;
+    gap: 12px;
+    margin: 12px 0 14px;
+  }
+
+  .harvest-card {
+    min-height: auto;
+    padding: 16px 14px 14px;
+    border-radius: 12px;
+  }
+
+  .harvest-card h2 {
+    font-size: 16px;
+    margin-bottom: 12px;
+  }
+
+  .card-columns {
+    grid-template-columns: 1fr 0.9fr 0.9fr;
+    gap: 6px 8px;
+  }
+
+  .card-head {
+    font-size: 11px;
+  }
+
+  .metric-label,
+  .metric-value {
+    font-size: 12px;
+  }
+
+  .realised-line {
+    margin-top: 12px;
+    gap: 10px;
+    font-size: 13px;
+  }
+
+  .realised-line strong {
+    font-size: 20px;
+  }
+
+  .savings-line {
+    font-size: 11px;
+    margin-top: 8px;
+  }
+
+  .table-card {
+    padding: 10px 0 6px;
+    border-radius: 12px;
+  }
+
+  .table-card h2 {
+    padding: 2px 12px 10px;
+    font-size: 16px;
+  }
+
+  .table-scroll {
+    overflow-x: auto;
+    -webkit-overflow-scrolling: touch;
+  }
+
+  .holdings-table {
+    min-width: 860px;
+  }
+
+  .holdings-table thead th {
+    padding: 10px 12px;
+    font-size: 11px;
+  }
+
+  .holdings-table tbody td {
+    padding: 10px 12px;
+    font-size: 12px;
+  }
+
+  .asset-cell {
+    gap: 8px;
+  }
+
+  .asset-cell img {
+    width: 20px;
+    height: 20px;
+  }
+
+  .asset-name {
+    font-size: 12px;
+    max-width: 180px;
+  }
+
+  .asset-symbol,
+  .sub-text {
+    font-size: 10px;
+  }
+
+  .view-all {
+    padding: 10px 12px 2px;
+    font-size: 12px;
+  }
+
+  .profit:hover::after,
+  .loss:hover::after {
+    font-size: 11px;
+    padding: 5px 8px;
+  }
+}
+
+
+@media (max-width: 768px) {
+  .table-card {
+    overflow: hidden;
+  }
+
+  .holdings-table {
+    min-width: 920px;
+  }
+}
+
+
